@@ -53,7 +53,7 @@ export const Contact: React.FC = () => {
       {/* Section Title */}
       <div ref={titleRef} className="flex flex-col items-center text-center mb-14 z-10">
         <span className="text-[#a31515] font-bold uppercase text-sm md:text-base tracking-[0.2em] mb-2 flex items-center gap-1.5">
-          <img src="/assets/icon.svg" alt="" aria-hidden="true" className="w-6 h-6 object-contain" />
+          <img src={`${import.meta.env.BASE_URL}assets/icon.svg`} alt="" aria-hidden="true" className="w-6 h-6 object-contain" />
           Get In Touch
         </span>
         <h2

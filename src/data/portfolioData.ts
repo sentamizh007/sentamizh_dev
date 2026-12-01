@@ -27,7 +27,7 @@ export const HERO = {
   tagline: 'I build cross-platform mobile apps with React Native and Expo, backed by React, Next.js and Node.js.',
   primaryButton: 'EXPLORE MY WORK',
   secondaryButton: 'Get In Touch',
-  image: '/assets/hero-red-bg.jpg', // 1920x1080, subject on the RIGHT side
+  image: `${import.meta.env.BASE_URL}assets/hero-red-bg.jpg`, // 1920x1080, subject on the RIGHT side
   imageAlt: 'Portrait of Sentamizhselvan S',
   imagePosition: '84% center', // CSS object-position fallback
 };
@@ -41,7 +41,7 @@ export const LOADER = {
 /* ───────────── 4. ABOUT ───────────── */
 export const ABOUT = {
   eyebrow: 'Mobile · Frontend · Full Stack',
-  portrait: '/media/profile.webp', // 4:5 portrait photo
+  portrait: `${import.meta.env.BASE_URL}media/profile.webp`, // 4:5 portrait photo
   portraitAlt: 'Portrait of Sentamizhselvan S',
   portraitCaption: 'Mobile & Full Stack Developer', // small red text under the name on the photo
   paragraphs: [
@@ -134,7 +134,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'Clocked HRMS',
     subtitle: 'India-first HRMS for attendance, leave and payroll',
     category: 'Web Platform',
-    poster: '/assets/thumbnails/project-1-1.jpg',
+    poster: `${import.meta.env.BASE_URL}assets/thumbnails/project-1-1.jpg`,
     description:
       'An India-first workforce management platform covering GPS attendance, offline-ready punches, leave workflows and payroll-ready records in one workspace.',
     tags: ['HRMS', 'GPS attendance', 'Leave', 'Payroll'],
@@ -146,7 +146,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'PaisaPop',
     subtitle: 'Expense tracker with AI spending insights',
     category: 'Mobile App',
-    poster: '/assets/thumbnails/project-2-1.jpg',
+    poster: `${import.meta.env.BASE_URL}assets/thumbnails/project-2-1.jpg`,
     description:
       'An Android expense tracker for logging spends in seconds, with visual analytics, budgets, searchable history and AI-powered spending insights. Live on Google Play with 500+ downloads.',
     tags: ['Expense tracking', 'Analytics', 'Budgets', 'AI insights'],
@@ -158,7 +158,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'Focura',
     subtitle: 'Pomodoro focus app with ambient sounds and AI planning',
     category: 'Mobile App',
-    poster: '/assets/thumbnails/project-3-1.jpg',
+    poster: `${import.meta.env.BASE_URL}assets/thumbnails/project-3-1.jpg`,
     description:
       'A focus app with a neon Pomodoro timer, ambient soundscapes (rain, forest, white noise), streaks and stats, and an AI task planner that turns goals into short focus sprints. Live on Google Play.',
     tags: ['Pomodoro', 'Soundscapes', 'AI planner', 'Analytics'],
@@ -170,7 +170,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'LawFinder',
     subtitle: 'Indian law search, offline library and daily quiz',
     category: 'Mobile App',
-    poster: '/assets/thumbnails/project-4-1.jpg',
+    poster: `${import.meta.env.BASE_URL}assets/thumbnails/project-4-1.jpg`,
     description:
       'An Android app to search 500+ Indian laws (IPC, BNS, IT Act and more) with definitions and punishments, save them for offline access, and take a daily legal quiz. Available in English, Hindi and Tamil.',
     tags: ['Law search', 'Offline access', 'Quiz', '3 languages'],
@@ -182,7 +182,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'Quotal',
     subtitle: 'Quote generator mobile app for iOS and Android',
     category: 'Mobile App',
-    poster: '/assets/thumbnails/project-5-1.jpg',
+    poster: `${import.meta.env.BASE_URL}assets/thumbnails/project-5-1.jpg`,
     description:
       'A cross-platform app for discovering, saving and sharing quotes. Favorites are stored on-device with SQLite so they work offline, and it supports multiple languages and custom themes.',
     tags: ['React Native', 'Expo', 'TypeScript', 'SQLite', 'i18next'],
@@ -194,7 +194,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     title: 'BoothMaven',
     subtitle: 'Event booth booking platform: web and mobile app',
     category: 'Web & Mobile App',
-    poster: '/assets/thumbnails/project-6-1.jpg',
+    poster: `${import.meta.env.BASE_URL}assets/thumbnails/project-6-1.jpg`,
     description:
       'An event booth booking platform with a responsive web app and an Android companion app for contacts, meetings, lists and QR / business-card scanning. The web app uses reusable components and code-splitting for fast loads, with external APIs for dynamic event data and real-time booking updates.',
     tags: ['React.js', 'Next.js', 'Tailwind CSS', 'REST APIs', 'Mobile app'],

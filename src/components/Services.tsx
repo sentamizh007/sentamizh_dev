@@ -44,7 +44,7 @@ export const Services: React.FC = () => {
       {/* Section Title */}
       <div ref={titleRef} className="flex flex-col items-center text-center mb-12 z-10">
         <span className="text-[#a31515] font-bold uppercase text-[10px] md:text-xs tracking-[0.2em] mb-2 flex items-center gap-1.5">
-          <img src="/assets/icon.svg" alt="" aria-hidden="true" className="w-4 h-4 object-contain" />
+          <img src={`${import.meta.env.BASE_URL}assets/icon.svg`} alt="" aria-hidden="true" className="w-4 h-4 object-contain" />
           What I Do
         </span>
         <h2
